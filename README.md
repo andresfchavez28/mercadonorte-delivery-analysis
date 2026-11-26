@@ -1,4 +1,4 @@
-# [Mercado Norte] · Analisis del proyecto
+# Mercado Norte · Analisis del proyecto
  
 **Rol:** Data Analyst Junior en Mercado Norte. Le reporto CEO.
 **Datos:** sintéticos, creados para un caso de estudio.
