@@ -1,5 +1,3 @@
-# mercado-norte-hallazgos
-
 # Mercado Norte · Analiss del proyecto
  
 **Rol:** Data Analyst Junior en Mercado Norte. Le reporto CEO.
