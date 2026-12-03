@@ -40,13 +40,8 @@ Reembolsan el 19,5% y el 18,0% de lo que venden, tres veces más que el resto. S
 ### H3 · Vender más no garantiza ganar más: la categoría que más vende es la única que pierde dinero Electrónica es 1.ª en ventas (34% del total) y última en margen (−$4.167). En las otras siete categorías, el orden de ventas y de margen casi coincide. *H3 se confirma, explicada por un solo caso: * Electrónica, por sus descuentos.
  
 ## 5. Recomendación
-
-Recomiendo **revisar los descuentos de los productos de Electrónica que pierden dinero y
-analizar las devoluciones de los productos de Ropa y Calzado con reembolso mayor al 20%**
-porque **Electrónica genera el 34% de las ventas con margen negativo y las devoluciones
-le quitan cerca de 13 puntos de margen a Ropa y Calzado**, y lo mediría con **el margen
-de contribución por categoría y la tasa de reembolso por producto, comparando Q4 contra
-Q3 2026**.
+ 
+Recomiendo *revisar los descuentos de los productos de Electrónica que pierden dinero y analizar las devoluciones de los productos de Ropa y Calzado con reembolso mayor al 20%* porque *Electrónica genera el 34% de las ventas con margen negativo y las devoluciones le quitan cerca de 13 puntos de margen a Ropa y Calzado, y lo mediría con **el margen de contribución por categoría y la tasa de reembolso por producto, comparando el cuarto trimestre (Q4: octubre a diciembre de 2026) contra el tercer trimestre (Q3: julio a septiembre de 2026), que es el periodo analizado*.
 .
  
 ## 6. Límites
